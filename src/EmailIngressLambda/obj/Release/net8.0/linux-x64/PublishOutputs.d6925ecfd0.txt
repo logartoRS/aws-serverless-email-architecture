@@ -1,0 +1,8 @@
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\EmailIngressLambda.deps.json
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\EmailIngressLambda.runtimeconfig.json
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\EmailIngressLambda.pdb
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\AWSSDK.Core.dll
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\AWSSDK.SQS.dll
+D:\Proyectos\AWS\EmailIngressLambda\bin\Release\net8.0\publish\EmailIngressLambda.dll

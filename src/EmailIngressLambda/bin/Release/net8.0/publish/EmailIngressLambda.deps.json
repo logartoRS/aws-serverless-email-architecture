@@ -1,0 +1,95 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0/linux-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {},
+    ".NETCoreApp,Version=v8.0/linux-x64": {
+      "EmailIngressLambda/1.0.0": {
+        "dependencies": {
+          "AWSSDK.SQS": "4.0.2.18",
+          "Amazon.Lambda.Core": "2.8.1",
+          "Amazon.Lambda.Serialization.SystemTextJson": "2.4.5"
+        },
+        "runtime": {
+          "EmailIngressLambda.dll": {}
+        }
+      },
+      "Amazon.Lambda.Core/2.8.1": {
+        "runtime": {
+          "lib/net8.0/Amazon.Lambda.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Amazon.Lambda.Serialization.SystemTextJson/2.4.5": {
+        "dependencies": {
+          "Amazon.Lambda.Core": "2.8.1"
+        },
+        "runtime": {
+          "lib/net8.0/Amazon.Lambda.Serialization.SystemTextJson.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "AWSSDK.Core/4.0.3.19": {
+        "runtime": {
+          "lib/net8.0/AWSSDK.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.3.19"
+          }
+        }
+      },
+      "AWSSDK.SQS/4.0.2.18": {
+        "dependencies": {
+          "AWSSDK.Core": "4.0.3.19"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.SQS.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.2.18"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EmailIngressLambda/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Amazon.Lambda.Core/2.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wLrBdUXY1jn12o3+sar5c5ApMJPGEMye+1rnyDjwCKA2rcPNMZbNsKLQ76bV+DGnx5CN8bArB26SKB/rEuxIxQ==",
+      "path": "amazon.lambda.core/2.8.1",
+      "hashPath": "amazon.lambda.core.2.8.1.nupkg.sha512"
+    },
+    "Amazon.Lambda.Serialization.SystemTextJson/2.4.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5A/uFtcGBbRP7yA2dAaG6H67Sb0HKvzy8tscHj8b4QiYsZ3fFykBdfqcYuLgIlTHJIutz6JzF8gOvlYH9/5s7g==",
+      "path": "amazon.lambda.serialization.systemtextjson/2.4.5",
+      "hashPath": "amazon.lambda.serialization.systemtextjson.2.4.5.nupkg.sha512"
+    },
+    "AWSSDK.Core/4.0.3.19": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8zIzN59+J6arYSyFuhnSxPepr8ff4p6li+MxKUUnqCgwZqQ+icEGJK/23c1USIEALqZZ5gdiITuH2sOZWQom+Q==",
+      "path": "awssdk.core/4.0.3.19",
+      "hashPath": "awssdk.core.4.0.3.19.nupkg.sha512"
+    },
+    "AWSSDK.SQS/4.0.2.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-B0E/fRmJtco5j3eNqlPDsssWIm3LfyX+FwgPaJ7UXzNCAGwLl9nrHGkQgaAfTFoua+9ZzbSD49hcu1QoA5zwzA==",
+      "path": "awssdk.sqs/4.0.2.18",
+      "hashPath": "awssdk.sqs.4.0.2.18.nupkg.sha512"
+    }
+  }
+}

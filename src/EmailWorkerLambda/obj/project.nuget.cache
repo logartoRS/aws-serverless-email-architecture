@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "AHTSp/BmYUk=",
+  "success": true,
+  "projectFilePath": "D:\\Proyectos\\AWS\\EmailWorkerLambda\\EmailWorkerLambda.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\amazon.lambda.core\\2.8.1\\amazon.lambda.core.2.8.1.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\amazon.lambda.serialization.systemtextjson\\2.4.5\\amazon.lambda.serialization.systemtextjson.2.4.5.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\amazon.lambda.sqsevents\\2.2.1\\amazon.lambda.sqsevents.2.2.1.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\awssdk.core\\4.0.3.19\\awssdk.core.4.0.3.19.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\awssdk.simpleemail\\4.0.2.17\\awssdk.simpleemail.4.0.2.17.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\microsoft.netcore.app.runtime.linux-x64\\8.0.24\\microsoft.netcore.app.runtime.linux-x64.8.0.24.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.24\\microsoft.windowsdesktop.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.linux-x64\\8.0.24\\microsoft.aspnetcore.app.runtime.linux-x64.8.0.24.nupkg.sha512",
+    "C:\\Users\\Brayan Retamozo\\.nuget\\packages\\microsoft.netcore.app.crossgen2.win-x64\\8.0.24\\microsoft.netcore.app.crossgen2.win-x64.8.0.24.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,9 @@
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\EmailWorkerLambda.deps.json
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\EmailWorkerLambda.runtimeconfig.json
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\EmailWorkerLambda.pdb
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\Amazon.Lambda.SQSEvents.dll
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\AWSSDK.Core.dll
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\AWSSDK.SimpleEmail.dll
+D:\Proyectos\AWS\EmailWorkerLambda\bin\Release\net8.0\publish\EmailWorkerLambda.dll
