@@ -29,13 +29,3 @@ dotnet restore
 dotnet build -c Release
 dotnet lambda deploy-function EmailWorkerLambda --function-runtime dotnet8
 ```
-
-## GitHub
-```bash
-git init
-git add .
-git commit -m "feat: initial serverless email architecture"
-git remote add origin https://github.com/TU_USUARIO/aws-serverless-email-architecture.git
-git branch -M main
-git push -u origin main
-```
